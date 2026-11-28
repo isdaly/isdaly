@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اسدالى | اناقتك تبدأ من احتشامك</title>
+<meta name="description" content="اسدالات بتصميمات أنيقة ومريحة، للكبار والأطفال. اطلبي من الموقع على واتساب.">
+<meta property="og:title" content="اسدالى"><meta property="og:description" content="اناقتك تبدأ من احتشامك"><meta property="og:image" content="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#f7e9e4;--mauve:#9c5552;--deep:#6e3a3a;--sand:#fbf5f2;--ink:#3b2a2a;--wa:#25a244}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Tajawal","Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7;padding-bottom:76px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{background:var(--deep);color:#fff;text-align:center;font-size:14px;padding:8px 12px}
+header.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #f0e2dd}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-size:26px;font-weight:800;color:var(--mauve);text-decoration:none}
+.links{display:none;gap:22px;font-weight:600}.links a{text-decoration:none;color:var(--deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 22px;border-radius:999px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.call{background:var(--mauve);color:#fff}.btn.wa{background:var(--wa);color:#fff}.btn.ghost{background:#fff;color:var(--mauve);border:1.5px solid var(--mauve)}
+.btn.sm{min-height:40px;font-size:14px;padding:0 16px}
+.hero{background:linear-gradient(180deg,var(--rose),#fff);overflow:hidden}
+.hero .wrap{display:flex;flex-direction:column-reverse;align-items:center;gap:8px;padding-top:24px}
+.hero-t{padding-bottom:28px}
+.eyebrow{display:inline-block;color:var(--mauve);border:1px solid var(--mauve);border-radius:999px;padding:2px 14px;font-size:13px}
+.hero h1{font-size:56px;line-height:1.15;margin:10px 0 0;color:var(--mauve);font-weight:800}
+.tag{font-size:21px;font-weight:700;color:var(--deep);margin:6px 0}
+.lead{color:#5a4646;margin:8px 0 18px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.hero img{width:100%;max-width:420px;border-radius:24px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:-8px;position:relative}
+.stat{background:#fff;border-radius:18px;padding:14px 8px;text-align:center;box-shadow:0 6px 20px rgba(110,58,58,.08)}
+.stat b{display:block;font-size:26px;color:var(--mauve)}.stat span{font-size:13px;color:#7a6666}
+section{padding:44px 0}
+h2.h{font-size:28px;margin:0 0 6px;color:var(--deep);font-weight:800}
+.sub{margin:0 0 20px;color:#7a6666}
+.feat{display:grid;grid-template-columns:1fr;gap:12px}
+.feat div{background:var(--sand);border-radius:20px;padding:20px}
+.feat b{display:block;font-size:20px;color:var(--mauve);margin-bottom:4px}
+.ram{background:var(--mauve);color:#fff;text-align:center}.ram h2{color:#fff}.ram p{color:#fbeeea;max-width:560px;margin:0 auto 16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px;scrollbar-width:none}
+.chip{flex:0 0 auto;border:1.5px solid #e3cfc9;background:#fff;color:var(--deep);border-radius:999px;padding:7px 18px;font:inherit;font-weight:600;cursor:pointer}
+.chip.on{background:var(--mauve);border-color:var(--mauve);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:var(--sand);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;opacity:0;transform:translateY(14px);transition:.5s}
+.card.in{opacity:1;transform:none}
+.sl{position:relative;aspect-ratio:3/4;background:#efe3de;overflow:hidden;cursor:zoom-in}
+.tr{display:flex;height:100%;direction:ltr;transition:transform .3s}
+.tr img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.nv{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--deep);font-size:20px;cursor:pointer;line-height:1}
+.nv.p{right:6px}.nv.n{left:6px}
+.dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:5px;direction:ltr}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.65)}.dots i.on{background:var(--mauve)}
+.badge{position:absolute;top:10px;right:10px;background:#fff;color:var(--mauve);font-weight:800;font-size:13px;border-radius:999px;padding:3px 12px;z-index:2}
+.badge.k{background:#e86f98;color:#fff}
+.inf{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nm{font-size:15px;font-weight:700;color:var(--deep);margin:0;line-height:1.5}
+.kid{font-size:13px;color:#d0527f;font-weight:700;margin:0}
+.pr{font-size:19px;font-weight:800;color:var(--mauve);margin:0}.pr.ask{font-size:14px;font-weight:600;color:#8a7373}
+.inf .btn{margin-top:auto}
+.steps{display:grid;grid-template-columns:1fr;gap:12px;counter-reset:s}
+.step{background:#fff;border:1px solid #f0e2dd;border-radius:20px;padding:18px 18px 18px 18px;position:relative;padding-right:64px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;right:16px;top:16px;width:36px;height:36px;border-radius:50%;background:var(--mauve);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.step b{display:block;color:var(--deep)}
+.ord{background:var(--sand)}
+.ordg{display:grid;grid-template-columns:1fr;gap:18px}
+.box{background:#fff;border-radius:20px;padding:18px}
+.cart{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:10px}
+.cart li{display:flex;align-items:center;gap:10px;border-bottom:1px solid #f3e7e3;padding-bottom:10px}
+.cart img{width:52px;height:68px;object-fit:cover;border-radius:10px}
+.cart .t{flex:1;font-size:14px;font-weight:600;color:var(--deep)}.cart .t small{display:block;color:#8a7373;font-weight:500}
+.q{display:flex;align-items:center;gap:6px}.q button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--mauve);background:#fff;color:var(--mauve);font-size:18px;cursor:pointer;line-height:1}
+.empty{color:#8a7373;font-size:14px}
+.tot{display:flex;justify-content:space-between;font-weight:800;color:var(--deep);font-size:17px}
+.note{font-size:12.5px;color:#8a7373;margin:6px 0 0}
+form label{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:600;color:#6a5757;margin-bottom:12px}
+form input,form textarea{font:inherit;font-size:16px;padding:12px;border:1.5px solid #e3cfc9;border-radius:12px;min-height:46px;color:var(--ink)}
+form textarea{min-height:76px;resize:vertical}
+.facts{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 16px}
+.facts div{background:#fff;border-radius:16px;padding:12px 16px}.facts dt{font-size:13px;color:#8a7373}.facts dd{margin:0;font-weight:700;color:var(--deep);font-size:17px}
+footer{background:var(--deep);color:#f3dcd6;padding:30px 0 20px;text-align:center}
+footer a{color:#fff}
+.bar{position:fixed;bottom:0;left:0;right:0;z-index:40;background:#fff;border-top:1px solid #f0e2dd;display:flex;gap:8px;padding:8px 12px}
+.bar .btn{flex:1;min-height:46px}
+.lb{position:fixed;inset:0;background:rgba(30,15,15,.93);display:none;align-items:center;justify-content:center;z-index:60;padding:14px;flex-direction:column;gap:10px}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:78vh;border-radius:12px}.lb p{color:#fff;margin:0}
+.lb .r{display:flex;gap:10px}.lb button{min-height:44px;min-width:44px;border:0;border-radius:999px;background:#fff;color:var(--deep);font:inherit;font-weight:700;padding:0 20px;cursor:pointer}
+.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:var(--deep);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:70;display:none}
+@media(min-width:768px){
+body{padding-bottom:0}.bar{display:none}.links{display:flex}
+.hero .wrap{flex-direction:row;align-items:center;gap:40px;padding-top:40px}.hero-t{flex:1;padding-bottom:50px}.hero img{flex:0 0 400px}
+.hero h1{font-size:76px}
+.feat{grid-template-columns:repeat(3,1fr)}
+.grid{grid-template-columns:repeat(4,1fr);gap:16px}
+.steps{grid-template-columns:repeat(3,1fr)}
+.ordg{grid-template-columns:1fr 1fr}
+.facts{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ===== global brand polish ===== */
+:root{--rose:#f1e4dd;--mauve:#8a4a47;--deep:#2b1b1b;--sand:#faf6f3;--ink:#2b1b1b;--gold:#b08968}
+body{letter-spacing:.1px}
+.top{background:#2b1b1b;font-size:12.5px;letter-spacing:.8px;padding:9px 12px}
+header.nav{background:rgba(255,255,255,.97);border-bottom:1px solid #eee3dd}
+.brand{font-weight:800;color:#2b1b1b;display:flex;align-items:baseline;gap:10px;font-size:28px}
+.brand small{font-size:11px;letter-spacing:5px;color:var(--gold);font-weight:500}
+.links a{font-size:14px;font-weight:500;color:#2b1b1b;letter-spacing:.5px}
+.btn{border-radius:2px;font-weight:600;letter-spacing:.4px;transition:.2s}
+.btn.call{background:#2b1b1b}.btn.call:hover{background:var(--mauve)}
+.btn.wa{background:#1f8a3b}
+.btn.ghost{border:1px solid #2b1b1b;color:#2b1b1b;background:transparent}.btn.ghost:hover{background:#2b1b1b;color:#fff}
+.hero{background:var(--rose)}
+.hero .wrap{padding-top:0;gap:0}
+.hero img{max-width:none;border-radius:0;width:calc(100% + 40px);margin:0 -20px;height:420px;object-fit:cover;object-position:50% 20%}
+.hero-t{padding:30px 0 44px}
+.eyebrow{border:0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);border-radius:0;padding:4px 2px;letter-spacing:3px;font-size:12px;color:var(--gold)}
+.hero h1{font-weight:800;color:#2b1b1b;font-size:72px;letter-spacing:-1px}
+.tag{font-weight:300;font-size:22px;color:var(--mauve);letter-spacing:.5px}
+.lead{max-width:460px}
+.mq{background:#2b1b1b;color:#f1e4dd;overflow:hidden;white-space:nowrap;padding:12px 0}
+.mqi{display:inline-block;animation:mq 28s linear infinite}
+.mqi span{margin:0 28px;font-size:13px;letter-spacing:3px}.mqi span:before{content:"\2726";margin-left:28px;color:var(--gold)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
+.stats{margin-top:32px;gap:0;border:1px solid #eee3dd}
+.stat{border-radius:0;box-shadow:none;padding:18px 6px}.stat+.stat{border-right:1px solid #eee3dd}
+.stat b{font-size:24px;color:#2b1b1b;font-weight:800}
+section{padding:64px 0}
+h2.h{font-weight:300;font-size:34px;letter-spacing:.5px;color:#2b1b1b}
+h2.h:after{content:"";display:block;width:44px;height:2px;background:var(--gold);margin-top:10px}
+.ram h2.h:after{margin:10px auto 0}
+.feat div{border-radius:0;background:#fff;border-top:2px solid var(--gold);padding:24px 18px;box-shadow:0 1px 0 #eee3dd}
+.feat b{color:#2b1b1b}
+.ram{background:#2b1b1b}.ram p{color:#e9d9d2}.ram .btn.ghost{color:#fff;border-color:#fff}.ram .btn.ghost:hover{background:#fff;color:#2b1b1b}
+.chip{border-radius:2px;border:1px solid #d9c8c0;font-weight:500;letter-spacing:.4px;padding:8px 20px}.chip.on{background:#2b1b1b;border-color:#2b1b1b}
+.grid{gap:10px}
+.card{background:transparent;border-radius:0}
+.sl{aspect-ratio:4/5;background:#f1e4dd;border-radius:0}
+.tr img{transition:transform .6s}.sl:hover .tr img{transform:scale(1.03)}
+.badge{top:0;right:0;border-radius:0;background:#fff;color:#2b1b1b;font-weight:600;font-size:12px;padding:5px 12px;letter-spacing:1px}
+.badge.k{background:#2b1b1b;color:#fff}
+.nv{border-radius:0;width:30px;height:40px;background:rgba(255,255,255,.9)}
+.inf{padding:12px 2px}
+.nm{font-weight:500;font-size:15px;color:#2b1b1b}
+.kid{color:var(--mauve);font-weight:600;letter-spacing:.3px}
+.pr{font-size:17px;font-weight:700;color:#2b1b1b}.pr.ask{font-weight:400}
+.inf .btn.sm{min-height:42px}
+.step{border-radius:0;border:1px solid #eee3dd}.step:before{border-radius:0;background:#2b1b1b}
+.ord{background:var(--sand)}
+.box{border-radius:0;border:1px solid #eee3dd}
+form input,form textarea{border-radius:2px}
+.cart img{border-radius:0}.q button{border-radius:2px;border-color:#2b1b1b;color:#2b1b1b}
+.facts div{border-radius:0;border:1px solid #eee3dd}
+footer{background:#2b1b1b}
+.bar{box-shadow:0 -4px 18px rgba(0,0,0,.06)}
+.bar .btn{min-width:0;padding:0 8px;font-size:15px;white-space:nowrap}
+.lb img{border-radius:0}.lb button{border-radius:2px}.toast{border-radius:2px;background:#2b1b1b}
+@media(min-width:768px){.hero .wrap{padding-top:0}.hero img{flex:0 0 46%;width:46%;margin:0;height:560px;border-radius:0}.hero h1{font-size:96px}.hero .wrap{align-items:stretch}.hero-t{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:40px 0}.grid{gap:18px}}
+.ram h2.h{color:#fff}.ram h2.h:after{background:var(--gold)}.fab{font-size:13px;color:#7a6666;margin:0}.rv{display:flex;flex-direction:column;gap:14px;align-items:flex-start}</style></head><body>
+<div class="top">استعدّي لرمضان: كوليكشن اسدالات جديد من اسدالى</div>
+<header class="nav"><div class="wrap"><a class="brand" href="#top">اسدالى<small>ISDALY</small></a>
+<nav class="links"><a href="#designs">التصميمات</a><a href="#how">إزاي تطلبي</a><a href="#order">اطلبي</a><a href="reviews.html">آراء العميلات</a><a href="#contact">تواصل</a></nav>
+<a class="btn call sm" href="tel:+201092304071"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> اتصال</a></div></header>
+<section class="hero" id="top"><div class="wrap"><div class="hero-t"><span class="eyebrow">اسدالات للكبار والأطفال</span><h1>اسدالى</h1><p class="tag">اناقتك تبدأ من احتشامك</p><p class="lead">اسدالات بتصميمات أنيقة ومريحة تجمع بين الشكل والستر والراحة. ألوان هادئة، نقشات، ودانتيل على الأكمام والطرحة.</p>
+<div class="acts"><a class="btn call" href="tel:+201092304071"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> اتصلي بينا</a><a class="btn wa" href="https://wa.me/201092304071" target="_blank" rel="noopener">واتساب</a><a class="btn ghost" href="#designs">شوفي التصميمات</a></div></div><img src="img/logo.jpg" alt="اسدالى"></div></section>
+<div class="mq"><div class="mqi"><span>كوليكشن رمضان</span><span>اسدالات للكبار والأطفال</span><span>اطلبي على واتساب</span><span>كوليكشن رمضان</span><span>اسدالات للكبار والأطفال</span><span>اطلبي على واتساب</span></div></div><div class="wrap"><div class="stats"><div class="stat"><b id="cnt">21</b><span>موديل</span></div><div class="stat"><b>2</b><span>كبار وأطفال</span></div><div class="stat"><b>واتساب</b><span>اطلبي في دقيقة</span></div></div></div>
+<section><div class="wrap"><h2 class="h">ليه اسدالى؟</h2><p class="sub">تفاصيل بنهتم بيها في كل اسدال.</p><div class="feat"><div><b>الشكل</b>تصميمات أنيقة بنقشات وألوان هادئة.</div><div><b>الستر</b>قصّات واسعة وساترة.</div><div><b>الراحة</b>خامات مريحة في اللبس والصلاة.</div></div></div></section>
+<section class="ram"><div class="wrap"><h2 class="h">استعدّي لرمضان</h2><p>جهّزنا كوليكشن اسدالات بألوان تليق بروح الشهر. اختاري اسدالك واطلبيه دلوقتي.</p><a class="btn ghost" href="#designs">اختاري اسدالك</a></div></section>
+<section id="designs"><div class="wrap"><h2 class="h">تصميماتنا</h2><p class="sub">اضغطي على الصورة لتكبيرها، واسحبي لمشاهدة صور أكتر. أضيفي اللي يعجبك للطلب.</p>
+<div class="chips" id="chips"></div><div class="grid" id="grid"></div></div></section>
+<section id="how"><div class="wrap"><h2 class="h">إزاي تطلبي؟</h2><p class="sub">تلات خطوات بسيطة.</p><div class="steps"><div class="step"><b>اختاري</b>أضيفي الموديلات اللي عجبتك للطلب.</div><div class="step"><b>اكتبي بياناتك</b>الاسم ورقم التليفون والعنوان.</div><div class="step"><b>ابعتي على واتساب</b>هتفتح رسالة جاهزة، دوسي إرسال وهنتواصل معاكي.</div></div></div></section>
+<section class="ord" id="order"><div class="wrap"><h2 class="h">اطلبي دلوقتي</h2><p class="sub">الطلب بيوصلنا كرسالة واتساب على رقم اسدالى.</p>
+<div class="ordg"><div class="box"><b style="color:var(--deep)">طلبك</b><ul class="cart" id="cart"></ul><div class="tot"><span>الإجمالي</span><span id="tot">0</span></div><p class="note" id="totn"></p></div>
+<form class="box" id="form"><label>الاسم<input id="fn" required autocomplete="name"></label><label>رقم التليفون<input id="fp" type="tel" inputmode="tel" required autocomplete="tel" dir="ltr"></label><label>العنوان<textarea id="fa" required autocomplete="street-address"></textarea></label><label>ملاحظات (اختياري)<input id="fo"></label><button class="btn wa" type="submit">ابعتي الطلب على واتساب</button></form></div></div></section>
+<section><div class="wrap rv"><h2 class="h">آراء عميلاتنا</h2><p class="sub">رسائل حقيقية من عميلاتنا بعد الاستلام.</p><a class="btn ghost" href="reviews.html">شوفي كل الآراء</a></div></section>
+<section id="contact"><div class="wrap"><h2 class="h">تواصلي معنا</h2><dl class="facts"><div><dt>المكان</dt><dd>محافظة الفيوم، مصر</dd></div><div><dt>رقم التواصل</dt><dd><bdi dir="ltr">010 92304071</bdi></dd></div></dl>
+<div class="acts"><a class="btn call" href="tel:+201092304071"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> اتصال</a><a class="btn wa" href="https://wa.me/201092304071" target="_blank" rel="noopener">واتساب</a><a class="btn ghost" href="https://www.facebook.com/profile.php?id=61594648672869" target="_blank" rel="noopener">صفحتنا على فيسبوك</a></div></div></section>
+<footer><div class="wrap">© اسدالى، اناقتك تبدأ من احتشامك</div></footer>
+<div class="bar"><a class="btn call" href="tel:+201092304071"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> اتصال</a><a class="btn wa" href="https://wa.me/201092304071" target="_blank" rel="noopener">واتساب</a><a class="btn ghost" href="#order">طلبي <span id="bc">0</span></a></div>
+<div class="lb" id="lb"><img id="lbi" alt=""><p id="lbt"></p><div class="r"><button id="lbn">التالي</button><button id="lbc">إغلاق</button><button id="lbp">السابق</button></div></div>
+<div class="toast" id="toast">اتضاف للطلب</div>
+<script>
+/* ===== عدّلي هنا: اسم + صور + سعر (فاضي = السعر عند التواصل) + tags للفلتر + kids للأطفال ===== */
+var WA="201092304071";
+var PRODUCTS=[
+{id:1,name:"أزرق وبنفسجي بنقشة زهور ودانتيل",images:["img/m1-1.jpg", "img/m1-2.jpg", "img/m1-3.jpg", "img/m1-4.jpg"],price:"680",tags:"ورد دانتيل"},
+{id:2,name:"بني بنقط بيضاء",images:["img/m2-1.jpg", "img/m2-2.jpg", "img/m2-3.jpg"],price:"550",tags:"نقط"},
+{id:3,name:"أخضر هادئ بنقشة زهور ودانتيل أبيض",images:["img/m3-1.jpg", "img/m3-2.jpg", "img/m3-3.jpg", "img/m3-4.jpg", "img/m3-5.jpg", "img/m3-6.jpg"],price:"",tags:"ورد دانتيل"},
+{id:4,name:"موف بأكمام دانتيل أسود",images:["img/m4-1.jpg", "img/m4-2.jpg", "img/m4-3.jpg", "img/m4-4.jpg"],price:"620",tags:"دانتيل"},
+{id:5,name:"أزرق سماوي بنقشة زهور",images:["img/m5-1.jpg", "img/m5-2.jpg", "img/m5-3.jpg", "img/m5-4.jpg"],price:"",tags:"ورد"},
+{id:6,name:"رمادي بنقشة هندسية وأكمام دانتيل أبيض",images:["img/m6-1.jpg", "img/m6-2.jpg", "img/m6-3.jpg", "img/m6-4.jpg"],price:"620",tags:"دانتيل"},
+{id:7,name:"بمبي للأطفال بدانتيل",images:["img/m7-1.jpg", "img/m7-2.jpg", "img/m7-3.jpg"],price:"",tags:"أطفال دانتيل"},
+{id:8,name:"كريمي بخطوط كحلي",images:["img/m8-1.jpg", "img/m8-2.jpg", "img/m8-3.jpg"],price:"620",tags:""},
+{id:9,name:"ساتان بيج بنقشة خطوط",images:["img/m9-1.jpg", "img/m9-2.jpg", "img/m9-3.jpg", "img/m9-4.jpg"],price:"600",tags:""},
+{id:10,name:"برتقالي بأكمام دانتيل أسود",images:["img/m10-1.jpg", "img/m10-2.jpg", "img/m10-3.jpg", "img/m10-4.jpg"],price:"",tags:"دانتيل"},
+{id:11,name:"رمادي بنقشة هندسية وأكمام زرقاء",images:["img/m11-1.jpg", "img/m11-2.jpg", "img/m11-3.jpg"],price:"",tags:""},
+{id:12,name:"أبيض بورد وأوراق وردي وأخضر",images:["img/m12-1.jpg", "img/m12-2.jpg", "img/m12-3.jpg", "img/m12-4.jpg"],price:"550",tags:"ورد دانتيل"},
+{id:13,name:"أبيض بزهور زرقاء",images:["img/m13-1.jpg", "img/m13-2.jpg", "img/m13-3.jpg"],price:"",tags:"ورد"},
+{id:14,name:"أسود بأكمام دانتيل",images:["img/m14-1.jpg", "img/m14-2.jpg", "img/m14-3.jpg", "img/m14-4.jpg"],price:"",tags:"أسود دانتيل"},
+{id:15,name:"عنابي بنقط بيضاء",images:["img/m15-0.jpg","img/m15-1.jpg", "img/m15-2.jpg", "img/m15-3.jpg"],price:"470",tags:"نقط"},
+{id:16,name:"رمادي بزهور صغيرة ودانتيل",images:["img/m16-0.jpg","img/m16-1.jpg", "img/m16-2.jpg", "img/m16-3.jpg"],price:"550",tags:"ورد دانتيل"},
+{id:17,name:"أبيض بورد ملونة صغيرة",images:["img/m17-1.jpg", "img/m17-2.jpg", "img/m17-3.jpg", "img/m17-4.jpg"],price:"",tags:"ورد"},
+{id:18,name:"وردي بنقشة زهور ودانتيل",images:["img/m18-1.jpg", "img/m18-2.jpg", "img/m18-3.jpg", "img/m18-4.jpg"],price:"",tags:"ورد دانتيل"},
+{id:19,name:"أسود بزهور صغيرة وردي وأبيض",images:["img/m19-1.jpg", "img/m19-2.jpg", "img/m19-3.jpg", "img/m19-4.jpg"],price:"550",tags:"ورد أسود دانتيل"},
+{id:20,name:"أسود بنقشة فهد",images:["img/m20-1.jpg", "img/m20-2.jpg", "img/m20-3.jpg"],price:"",tags:"أسود"},
+{id:21,name:"أخضر هادئ للأطفال بدانتيل أبيض",images:["img/m21-1.jpg"],price:"400",tags:"أطفال ورد دانتيل"}
+];
+var KIDS={7:1,21:1};
+function pt(p){return p?p+" ج.م":"السعر عند التواصل"}
+var grid=document.getElementById("grid"),chips=document.getElementById("chips"),cart={},cur="الكل";
+document.getElementById("cnt").textContent=PRODUCTS.length;
+var F=["الكل","دانتيل","ورد","نقط","أسود","أطفال"];
+F.forEach(function(f){var b=document.createElement("button");b.className="chip"+(f=="الكل"?" on":"");b.textContent=f;b.onclick=function(){cur=f;[].forEach.call(chips.children,function(c){c.className="chip"+(c==b?" on":"")});render()};chips.appendChild(b)});
+var io=window.IntersectionObserver?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1}):null;
+var lbList=[],lbI=0;
+function showLb(list,i,t){lbList=list;lbI=(i+list.length)%list.length;document.getElementById("lbi").src=list[lbI];document.getElementById("lbt").textContent=t;document.getElementById("lb").classList.add("on")}
+function render(){grid.innerHTML="";
+PRODUCTS.filter(function(p){return cur=="الكل"||(p.tags||"").indexOf(cur)>-1}).forEach(function(p){
+var d=document.createElement("article");d.className="card";var m=p.images.length>1,kid=KIDS[p.id];
+d.innerHTML='<div class="sl">'+(kid?'<span class="badge k">أطفال</span>':'<span class="badge">'+p.id+'</span>')+'<div class="tr">'+p.images.map(function(s){return '<img src="'+s+'" alt="'+p.name+'" loading="lazy">'}).join("")+'</div>'+(m?'<button type="button" class="nv p" aria-label="السابق">›</button><button type="button" class="nv n" aria-label="التالي">‹</button><div class="dots">'+p.images.map(function(_,j){return '<i'+(j?'':' class="on"')+'></i>'}).join("")+'</div>':'')+'</div><div class="inf"><h3 class="nm">'+p.name+'</h3>'+(kid?'<p class="kid">دلّعي بنتك</p>':'')+(p.fabric?'<p class="fab">الخامة: '+p.fabric+'</p>':'')+'<p class="pr'+(p.price?'':' ask')+'">'+pt(p.price)+'</p><button type="button" class="btn ghost sm add">أضيفي للطلب</button></div>';
+grid.appendChild(d);if(io)io.observe(d);else d.classList.add("in");
+var tr=d.querySelector(".tr"),dots=d.querySelectorAll(".dots i"),n=p.images.length,c=0,sx=null;
+function go(x){c=(x+n)%n;tr.style.transform="translateX(-"+c*100+"%)";dots.forEach(function(e,j){e.className=j==c?"on":""})}
+if(m){d.querySelector(".p").onclick=function(e){e.stopPropagation();go(c-1)};d.querySelector(".n").onclick=function(e){e.stopPropagation();go(c+1)};
+tr.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});tr.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?c+1:c-1);sx=null})}
+d.querySelector(".sl").onclick=function(){showLb(p.images,c,p.name)};
+d.querySelector(".add").onclick=function(){cart[p.id]=(cart[p.id]||0)+1;drawCart();var t=document.getElementById("toast");t.style.display="block";clearTimeout(t.h);t.h=setTimeout(function(){t.style.display="none"},1400)};
+})}
+function byId(id){return PRODUCTS.filter(function(p){return p.id==id})[0]}
+function drawCart(){var ul=document.getElementById("cart");ul.innerHTML="";var ids=Object.keys(cart).filter(function(k){return cart[k]>0}),tot=0,unp=0,cnt=0;
+if(!ids.length)ul.innerHTML='<li class="empty">لسه ماضفتيش موديلات. اختاري من التصميمات.</li>';
+ids.forEach(function(k){var p=byId(k),q=cart[k];cnt+=q;if(p.price)tot+=p.price*q;else unp++;var li=document.createElement("li");li.innerHTML='<img src="'+p.images[0]+'" alt=""><div class="t">'+p.name+'<small>'+pt(p.price)+'</small></div><div class="q"><button type="button" aria-label="زيادة">+</button><b>'+q+'</b><button type="button" aria-label="نقص">−</button></div>';
+var b=li.querySelectorAll("button");b[0].onclick=function(){cart[k]++;drawCart()};b[1].onclick=function(){cart[k]--;drawCart()};ul.appendChild(li)});
+document.getElementById("tot").textContent=tot+" ج.م";document.getElementById("totn").textContent=unp?"فيه "+unp+" موديل سعره عند التواصل، مش داخل في الإجمالي.":"";document.getElementById("bc").textContent=cnt}
+document.getElementById("form").addEventListener("submit",function(e){e.preventDefault();
+var ids=Object.keys(cart).filter(function(k){return cart[k]>0});if(!ids.length){alert("أضيفي موديل واحد على الأقل للطلب");location.hash="#designs";return}
+var tot=0,L=ids.map(function(k){var p=byId(k),q=cart[k];if(p.price)tot+=p.price*q;return "- موديل "+p.id+": "+p.name+" × "+q+" ("+pt(p.price)+")"});
+var o=document.getElementById("fo").value.trim();
+var t="طلب جديد من موقع اسدالى\n"+L.join("\n")+"\nالإجمالي (للموديلات المسعّرة): "+tot+" ج.م\nالاسم: "+document.getElementById("fn").value.trim()+"\nالتليفون: "+document.getElementById("fp").value.trim()+"\nالعنوان: "+document.getElementById("fa").value.trim()+(o?"\nملاحظات: "+o:"");
+location.href="https://wa.me/"+WA+"?text="+encodeURIComponent(t)});
+var lb=document.getElementById("lb");
+document.getElementById("lbc").onclick=function(){lb.classList.remove("on")};
+document.getElementById("lbn").onclick=function(){showLb(lbList,lbI+1,document.getElementById("lbt").textContent)};
+document.getElementById("lbp").onclick=function(){showLb(lbList,lbI-1,document.getElementById("lbt").textContent)};
+lb.addEventListener("click",function(e){if(e.target===lb)lb.classList.remove("on")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")});
+render();drawCart();
+</script></body></html>
