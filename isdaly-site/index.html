@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اسدالى | اناقتك تبدأ من احتشامك</title>
+<meta name="description" content="اسدالات بتصميمات أنيقة ومريحة تجمع بين الشكل والستر والراحة والشكل الراقي.">
+<meta property="og:title" content="اسدالى"><meta property="og:description" content="اناقتك تبدأ من احتشامك"><meta property="og:image" content="img/logo.jpg">
+<style>
+html,body{margin:0;background:#fff}
+.isd-card{max-width:1040px;margin:0 auto}
+
+.isd-card { --isd-rose: #f7e9e4; --isd-mauve: #9c5552; --isd-deep: #6e3a3a; --isd-sand: #fbf5f2; padding: 0 !important; font-family: "Tajawal", "Noto Naskh Arabic", "Segoe UI", Tahoma, system-ui, sans-serif; color: #3b2a2a; overflow-x: hidden; }
+.isd-card * { box-sizing: border-box; }
+.isd-hero { display: flex; flex-direction: column-reverse; background: linear-gradient(180deg, var(--isd-rose), #fff); }
+.isd-hero-text { padding: 28px 24px 8px; text-align: start; }
+.isd-hero-img { display: block; width: 100%; max-height: 380px; object-fit: cover; object-position: 50% 30%; }
+.isd-eyebrow { display: inline-block; font-size: 13px; letter-spacing: 0; color: var(--isd-mauve); border: 1px solid var(--isd-mauve); border-radius: 999px; padding: 2px 14px; }
+.isd-title { font-size: 52px; line-height: 1.2; margin: 12px 0 0; color: var(--isd-mauve); font-weight: 800; }
+.isd-tag { font-size: 20px; margin: 6px 0 0; color: var(--isd-deep); font-weight: 600; }
+.isd-lead { font-size: 16px; line-height: 1.9; margin: 14px 0 0; color: #5a4646; }
+.isd-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; margin: 20px 0 20px; padding: 0 28px; border-radius: 999px; background: var(--isd-mauve); color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; }
+.isd-sec { padding: 36px 24px; }
+.isd-about { background: var(--isd-sand); }
+.isd-ramadan { background: var(--isd-mauve); color: #fff; text-align: center; }
+.isd-ramadan .isd-h2 { color: #fff; }
+.isd-ramadan .isd-p { color: #fbeeea; }
+.isd-h2 { font-size: 26px; margin: 0 0 12px; color: var(--isd-deep); font-weight: 800; }
+.isd-p { font-size: 16px; line-height: 1.95; margin: 0 0 12px; }
+.isd-sub { margin: 0 0 18px; color: #7a6666; font-size: 14px; }
+.isd-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+.isd-pillars div { background: #fff; border-radius: 18px; padding: 16px 8px; text-align: center; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 1px 0 #eed9d3; }
+.isd-pillars strong { color: var(--isd-mauve); font-size: 20px; }
+.isd-pillars span { font-size: 13px; color: #6a5757; line-height: 1.5; }
+.isd-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.isd-tile { all: unset; cursor: pointer; display: flex; flex-direction: column; border-radius: 18px; overflow: hidden; background: var(--isd-sand); }
+.isd-tile:focus-visible { outline: 3px solid var(--isd-mauve); outline-offset: 2px; }
+.isd-tile img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 25%; display: block; }
+.isd-tile span { padding: 10px 12px 12px; font-size: 14px; font-weight: 600; color: var(--isd-deep); line-height: 1.5; }
+.isd-contact { background: var(--isd-sand); }
+.isd-facts { margin: 0 0 12px; display: flex; flex-direction: column; gap: 10px; }
+.isd-facts div { background: #fff; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; }
+.isd-facts dt { font-size: 13px; color: #8a7373; }
+.isd-facts dd { margin: 0; font-size: 17px; font-weight: 700; color: var(--isd-deep); }
+.isd-foot { text-align: center; padding: 20px; color: #8a7373; font-size: 13px; }
+@media (min-width: 768px) {
+  .isd-hero { flex-direction: row; align-items: stretch; min-height: 460px; }
+  .isd-hero-text { flex: 1; padding: 64px 48px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .isd-hero-img { flex: 1; width: 50%; max-height: none; object-fit: cover; }
+  .isd-title { font-size: 72px; }
+  .isd-sec { padding: 56px 48px; }
+  .isd-grid { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+  .isd-facts { flex-direction: row; }
+  .isd-facts div { flex: 1; }
+}
+
+.isd-cta,.isd-link{cursor:pointer}
+.isd-link{color:var(--isd-deep);font-weight:700}
+.isd-lb{position:fixed;inset:0;background:rgba(30,15,15,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;flex-direction:column;gap:12px}
+.isd-lb.on{display:flex}
+.isd-lb img{max-width:100%;max-height:80vh;border-radius:12px}
+.isd-lb p{color:#fff;margin:0;font-size:16px}
+.isd-lb button{min-height:44px;min-width:44px;border:0;border-radius:999px;background:#fff;color:#6e3a3a;font-size:16px;font-weight:700;padding:0 22px;cursor:pointer}
+.isd-lb-row{display:flex;gap:10px}
+</style></head><body>
+<main class="isd-card">
+<section class="isd-hero"><div class="isd-hero-text"><span class="isd-eyebrow">اسدالات</span><h1 class="isd-title">اسدالى</h1><p class="isd-tag">اناقتك تبدأ من احتشامك</p><p class="isd-lead">اسدالات بتصميمات أنيقة ومريحة تجمع بين الشكل والستر والراحة والشكل الراقي.</p><a class="isd-cta" href="#designs">شوفي التصميمات</a></div><img class="isd-hero-img" src="img/logo.jpg" alt="شعار اسدالى بجانب اسدال بلون وردي هادئ"></section>
+<section class="isd-sec isd-about"><h2 class="isd-h2">عن اسدالى</h2><p class="isd-p">اسدالى اسدالات بتصميمات أنيقة، بنهتم فيها بالتفاصيل: ألوان هادئة، ونقشات، ودانتيل على الأكمام والطرحة.</p><div class="isd-pillars"><div><strong>الشكل</strong><span>تصميمات أنيقة</span></div><div><strong>الستر</strong><span>قصّات واسعة وساترة</span></div><div><strong>الراحة</strong><span>مريحة في اللبس</span></div></div></section>
+<section class="isd-sec isd-ramadan"><h2 class="isd-h2">استعدّي لرمضان</h2><p class="isd-p">جهّزنا كوليكشن اسدالات بألوان تليق بروح الشهر. يلا اجهزي عشان تختاري اسدالك من اسدالى.</p></section>
+<section class="isd-sec" id="designs"><h2 class="isd-h2">من تصميماتنا</h2><p class="isd-sub">صور من صفحتنا. اضغطي على أي صورة لتكبيرها.</p><div class="isd-grid">
+<button type="button" class="isd-tile" data-i="0" aria-label="أخضر هادئ بدانتيل أبيض"><img src="img/g2.jpg" alt="اسدال أخضر هادئ بنقشة زهور صغيرة وطرحة بدانتيل أبيض" loading="lazy"><span>أخضر هادئ بدانتيل أبيض</span></button>
+<button type="button" class="isd-tile" data-i="1" aria-label="أزرق سماوي بنقشة زهور"><img src="img/g10.jpg" alt="اسدال أزرق سماوي بنقشة زهور وأكمام مكسرة ودانتيل" loading="lazy"><span>أزرق سماوي بنقشة زهور</span></button>
+<button type="button" class="isd-tile" data-i="2" aria-label="موف بدانتيل أسود"><img src="img/g7.jpg" alt="اسدال موف بطرحة وأكمام بدانتيل أسود" loading="lazy"><span>موف بدانتيل أسود</span></button>
+<button type="button" class="isd-tile" data-i="3" aria-label="نقشة هندسية بأكمام دانتيل"><img src="img/g13.jpg" alt="اسدال بنقشة هندسية رمادية وأكمام بدانتيل شفاف" loading="lazy"><span>نقشة هندسية بأكمام دانتيل</span></button>
+<button type="button" class="isd-tile" data-i="4" aria-label="زهور صغيرة بدرجات الأخضر"><img src="img/g1.jpg" alt="اسدال بنقشة زهور صغيرة بدرجات الأخضر" loading="lazy"><span>زهور صغيرة بدرجات الأخضر</span></button>
+<button type="button" class="isd-tile" data-i="5" aria-label="تفصيلة الأكمام بالدانتيل"><img src="img/g5.jpg" alt="تفصيلة أكمام واسعة بدانتيل أسود على اسدال موف" loading="lazy"><span>تفصيلة الأكمام بالدانتيل</span></button>
+<button type="button" class="isd-tile" data-i="6" aria-label="طرحة بحافة دانتيل"><img src="img/g12.jpg" alt="اسدال أزرق بنقشة زهور وطرحة بحافة دانتيل" loading="lazy"><span>طرحة بحافة دانتيل</span></button>
+<button type="button" class="isd-tile" data-i="7" aria-label="أسود بنقشة زهور"><img src="img/g16.jpg" alt="قماش أسود بنقشة فراشات وزهور" loading="lazy"><span>أسود بنقشة زهور</span></button>
+<button type="button" class="isd-tile" data-i="8" aria-label="تفصيلة الدانتيل"><img src="img/g3.jpg" alt="تفصيلة دانتيل أبيض على قماش بنقشة زهور ملونة" loading="lazy"><span>تفصيلة الدانتيل</span></button>
+<button type="button" class="isd-tile" data-i="9" aria-label="كم بدانتيل شفاف"><img src="img/g14.jpg" alt="تفصيلة كم بدانتيل شفاف على قماش رمادي منقوش" loading="lazy"><span>كم بدانتيل شفاف</span></button>
+</div></section>
+<section class="isd-sec isd-contact"><h2 class="isd-h2">تواصلي معنا</h2><dl class="isd-facts"><div><dt>المكان</dt><dd>محافظة الفيوم، مصر</dd></div><div><dt>رقم التواصل</dt><dd><bdi dir="ltr">010 95272070</bdi></dd></div><div><dt>المواعيد</dt><dd>مفتوح دائمًا (كما هو مكتوب على الصفحة)</dd></div></dl><p class="isd-p"><a class="isd-link" href="https://www.facebook.com/profile.php?id=61594648672869" target="_blank" rel="noopener">صفحتنا على فيسبوك</a></p></section>
+<footer class="isd-foot">© اسدالى</footer>
+</main>
+<div class="isd-lb" id="lb" role="dialog" aria-modal="true"><img id="lbi" alt=""><p id="lbt"></p><div class="isd-lb-row"><button type="button" id="lbn">التالي</button><button type="button" id="lbc">إغلاق</button><button type="button" id="lbp">السابق</button></div></div>
+<script>
+var T=document.querySelectorAll('.isd-tile'),lb=document.getElementById('lb'),i=0;
+function show(n){i=(n+T.length)%T.length;var im=T[i].querySelector('img');document.getElementById('lbi').src=im.src;document.getElementById('lbi').alt=im.alt;document.getElementById('lbt').textContent=T[i].getAttribute('aria-label');lb.classList.add('on')}
+T.forEach(function(t,k){t.addEventListener('click',function(){show(k)})});
+document.getElementById('lbc').onclick=function(){lb.classList.remove('on')};
+document.getElementById('lbn').onclick=function(){show(i+1)};
+document.getElementById('lbp').onclick=function(){show(i-1)};
+lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('on')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+</script></body></html>
